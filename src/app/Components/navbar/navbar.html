@@ -1,0 +1,78 @@
+<header class="bms-header">
+  <div class="nav-row top-nav">
+    <div class="nav-left">
+    <p class="logo">Book<span class="logo-highlight">Show</span></p>
+      <div class="search-container">
+        <span class="material-symbols-outlined search-icon">search</span>
+        <input type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities">
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="location-btn" (click)="toggleLocationModal()">
+        <span>{{ selectedCity }}</span>
+        <span class="material-symbols-outlined">keyboard_arrow_down</span>
+      </div>
+      <button class="signin-btn">Sign in</button>
+      <div class="profile-trigger" (click)="toggleProfile()">
+        <span class="material-symbols-outlined">menu</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- City Location Modal -->
+<div class="overlay" *ngIf="isLocationModalOpen" (click)="toggleLocationModal()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <div class="modal-search">
+      <span class="material-symbols-outlined">search</span>
+      <input type="text" placeholder="Search for your city">
+    </div>
+    <div class="detect-me">
+      <span class="material-symbols-outlined">my_location</span>
+      <span>Detect my location</span>
+    </div>
+    <h3>Popular Cities</h3>
+    <div class="cities-grid">
+      <div class="city-item" *ngFor="let city of popularCities" (click)="selectCity(city.name)">
+        <img [src]="city.img" [alt]="city.name">
+        <span>{{ city.name }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Profile Sidebar -->
+<div class="overlay" *ngIf="isProfileOpen" (click)="toggleProfile()">
+  <div class="sidebar" (click)="$event.stopPropagation()">
+    <div class="sidebar-header">
+      <div>
+        <h2>Hey!</h2>
+        <span class="edit-link">Edit Profile &gt;</span>
+      </div>
+      <div class="user-avatar">
+        <span class="material-symbols-outlined">person</span>
+      </div>
+    </div>
+
+    <div class="whatsapp-banner">
+      <span class="material-symbols-outlined">chat</span>
+      <div class="banner-text">
+        <p>Get tickets on WhatsApp/SMS!</p>
+        <small>Add your Mobile Number</small>
+      </div>
+      <span class="material-symbols-outlined">chevron_right</span>
+    </div>
+
+    <ul class="menu-items">
+      <li><span class="material-symbols-outlined">notifications</span> Notifications</li>
+      <li><span class="material-symbols-outlined">confirmation_number</span> Your Orders</li>
+      <li><span class="material-symbols-outlined">desktop_windows</span> Stream Library</li>
+      <li><span class="material-symbols-outlined">help</span> Help &amp; Support</li>
+    </ul>
+
+    <div class="sidebar-footer">
+      <button class="signout-btn">Sign out</button>
+    </div>
+  </div>
+</div>

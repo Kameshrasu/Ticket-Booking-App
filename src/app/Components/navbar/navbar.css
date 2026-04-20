@@ -1,0 +1,363 @@
+/* ── Material Icons ── */
+.material-symbols-outlined {
+  vertical-align: middle;
+  font-size: 22px;
+  user-select: none;
+}
+
+/* ── Base Header ── */
+* {
+  box-sizing: border-box;
+}
+
+.bms-header {
+  background: #333545;
+  width: 100%;
+  color: white;
+}
+
+/* ── Top Nav ── */
+.nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top-nav {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 10px 24px;
+  gap: 16px;
+  height:80px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+  margin: 0;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  cursor: pointer;
+  padding-right: 100px;
+}
+
+.logo-highlight {
+  color: #f84464;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 4px;
+  padding: 7px 12px;
+  flex: 1;
+  max-width: 540px;
+  gap: 8px;
+}
+
+.search-icon {
+  color: #888;
+  font-size: 20px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: #333;
+  width: 100%;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.location-btn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 13.5px;
+  color: white;
+  white-space: nowrap;
+}
+
+.signin-btn {
+  background: #f84464;
+  color: white;
+  border: none;
+  padding: 7px 18px;
+  border-radius: 4px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.signin-btn:hover {
+  background: #e03050;
+}
+
+.profile-trigger {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Bottom Nav ── */
+.bottom-nav {
+  background: #1f2533;
+  max-width: 100%;
+  padding: 0 24px;
+}
+
+.nav-row.bottom-nav {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+  justify-content: space-between;
+}
+
+.links-left,
+.links-right {
+  display: flex;
+  align-items: center;
+}
+
+.links-left a,
+.links-right a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 13.5px;
+  padding: 11px 14px;
+  display: inline-block;
+  transition: color 0.15s;
+}
+
+.links-left a:hover,
+.links-right a:hover {
+  color: white;
+}
+
+/* ── Overlay ── */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* ── City Modal ── */
+.modal {
+  background: white;
+  color: #333;
+  width: 680px;
+  margin-top: 60px;
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.modal-search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px 12px;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.modal-search .material-symbols-outlined {
+  color: #888;
+}
+
+.modal-search input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  flex: 1;
+}
+
+.detect-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #f84464;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+.modal h3 {
+  font-size: 12px;
+  color: #888;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.city-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px 4px;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+
+.city-item:hover {
+  background: #f5f5f5;
+}
+
+.city-item img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.city-item span {
+  font-size: 12.5px;
+  color: #333;
+  text-align: center;
+}
+
+/* ── Profile Sidebar ── */
+.sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 300px;
+  height: 100%;
+  background: white;
+  color: #333;
+  box-shadow: -4px 0 16px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 16px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.sidebar-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.edit-link {
+  font-size: 12px;
+  color: #f84464;
+  cursor: pointer;
+}
+
+.user-avatar {
+  background: #ebebeb;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-avatar .material-symbols-outlined {
+  color: #888;
+  font-size: 28px;
+}
+
+.whatsapp-banner {
+  background: #fff9e5;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.banner-text p {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.banner-text small {
+  color: #888;
+}
+
+.menu-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-items li {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f5f5f5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.menu-items li:hover {
+  background: #fafafa;
+}
+
+.sidebar-footer {
+  padding: 8px 0;
+}
+
+.signout-btn {
+  display: block;
+  width: calc(100% - 32px);
+  margin: 16px;
+  padding: 10px;
+  border: 1px solid #f84464;
+  background: white;
+  color: #f84464;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.signout-btn:hover {
+  background: #fff0f3;
+}
